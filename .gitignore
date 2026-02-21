@@ -1,0 +1,5 @@
+.env
+.claude/
+Stick Agent/Config.swift
+*.xcuserstate
+xcuserdata/
